@@ -47,5 +47,6 @@ seo:
   metaDescription: Software and data portfolio — resume for Shea Whipple.
   type: Seo
   addTitleSuffix: false
+  metaTags: []
 type: PageLayout
 ---
