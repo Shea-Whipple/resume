@@ -1,4 +1,6 @@
 ---
+# Notes (not shown on the site):
+# Source Google Doc: https://docs.google.com/document/d/1V2oM2bbO93YqTywFUabC310FwCoAdse8MeqTpcg1i3Q/edit?usp=sharing
 type: PageLayout
 title: Resume and CV
 sections:
@@ -25,16 +27,15 @@ sections:
 
       **Location:** Las Vegas, Nevada
     actions:
-      - type: Link
-        label: Source Google Doc
-        altText: Open the Google Doc source for this resume
-        url: >-
-          https://docs.google.com/document/d/1V2oM2bbO93YqTywFUabC310FwCoAdse8MeqTpcg1i3Q/edit?usp=sharing
+      - type: Button
+        label: Download PDF
+        altText: Download the resume as a PDF
+        url: /Shea-Whipple-Resume.pdf
         showIcon: true
         icon: arrowRight
         iconPosition: right
-        style: secondary
-        elementId: ''
+        style: primary
+        elementId: resume-pdf
     colors: bg-light-fg-dark
     styles:
       self:
@@ -94,6 +95,23 @@ sections:
         title: Experience
         subtitle: ''
         text: >
+          **Justice Law Center, Las Vegas — Full stack web dev**
+
+
+          *December 2026 – Present*
+
+
+          Silver State Eviction Services — full-stack landlord intake for Nevada
+          eviction notices. Built and shipped a production web app where
+          landlords sign in, pick a notice or complaint, and submit case
+          details. The app fills official court PDFs, stores office data in
+          Postgres, and after the daily cutoff emails one print/mail packet with
+          notices, a route sheet, labels, and mailing certificates. Accounts
+          include password reset, staff email OTP, and saved properties. Stack:
+          Next.js, React, TypeScript, Tailwind, Neon Auth and Postgres, Vercel,
+          pdf-lib, Zod, and Resend.
+
+
           **Nevada Ready Mix, Las Vegas — Programmer**
 
 
@@ -170,11 +188,12 @@ sections:
           maintenance.
 
 
-          Programming and data: JavaScript, Python, C++, HTML, SQLite, RStudio,
+          Programming and data: JavaScript, TypeScript, React, Next.js, Python,
+          C++, HTML, Tailwind, SQLite, Postgres, Neon, Vercel, RStudio,
           tidymodels, tidyverse, and practical LLM tooling. Version control and
-          databases with GitHub, T-SQL, and SSMS. Experience with regression and
-          classification, preprocessing, feature engineering, model building,
-          and evaluation.
+          databases with GitHub, Git, T-SQL, and SSMS. Experience with
+          regression and classification, preprocessing, feature engineering,
+          model building, and evaluation.
         actions: []
         colors: bg-light-fg-dark
         styles:
